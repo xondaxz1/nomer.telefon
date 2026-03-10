@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>My Payment Site</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#0057ff,#ffd500);
+text-align:center;
+color:white;
+height:100vh;
+margin:0;
+}
+
+h1{
+margin-top:120px;
+font-size:45px;
+}
+
+button{
+padding:15px 35px;
+font-size:20px;
+background:#ffd500;
+color:#0033cc;
+border:none;
+border-radius:10px;
+cursor:pointer;
+margin-top:20px;
+font-weight:bold;
+}
+
+button:hover{
+background:white;
+}
+
+.apps{
+display:none;
+margin-top:50px;
+}
+
+.app{
+display:inline-block;
+background:white;
+color:black;
+padding:20px;
+border-radius:15px;
+margin:20px;
+cursor:pointer;
+width:150px;
+}
+
+.app img{
+width:80px;
+}
+
+.form{
+display:none;
+margin-top:40px;
+}
+
+input{
+padding:12px;
+width:250px;
+border-radius:8px;
+border:none;
+margin:10px;
+font-size:16px;
+}
+
+#result{
+margin-top:30px;
+font-size:28px;
+color:#ffd500;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Добро пожаловать</h1>
+
+<button onclick="start()">Начинать</button>
+
+<div class="apps" id="apps">
+
+<div class="app" onclick="openForm()">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968770.png">
+<p>Yandex</p>
+</div>
+
+<div class="app" onclick="openForm()">
+<img src="https://play-lh.googleusercontent.com/qU4J4iigFsMghvYDn8ApX2HFqRSbVSSMzdg3NofM8JrIoYNewc0hXtOD87mpy4VbQJU">
+<p>Uzum</p>
+</div>
+
+<div class="app" onclick="openForm()">
+<img src="https://cdn-icons-png.flaticon.com/512/2830/2830284.png">
+<p>Bank</p>
+</div>
+
+</div>
+
+<div class="form" id="form">
+
+<h2>Telefon raqamingizni kiriting</h2>
+
+<input type="text" placeholder="+998">
+
+<br>
+
+<button onclick="done()">Yuborish</button>
+
+</div>
+
+<h2 id="result"></h2>
+
+<script>
+
+function start(){
+document.getElementById("apps").style.display="block";
+}
+
+function openForm(){
+document.getElementById("form").style.display="block";
+}
+
+function done(){
+document.getElementById("result").innerHTML="Pul tushdi";
+}
+
+</script>
+
+</body>
+</html>`11
